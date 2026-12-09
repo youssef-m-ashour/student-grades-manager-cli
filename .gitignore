@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+
+# Local data created by the app
+students.csv
+
+# IDE
+.vscode/
+.idea/
